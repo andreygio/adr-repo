@@ -15,6 +15,11 @@ Cada decisión sigue el formato estándar de **Architecture Decision Record (ADR
 | [ADR-005](docs/adr/ADR-005-distribucion-contenido.md) | Distribución de Contenido y Reducción de Latencia | Aceptado | #5 Latencia del contenido |
 | [ADR-006](docs/adr/ADR-006-seguridad-informacion.md) | Cifrado de Datos en Reposo y en Tránsito | Aceptado | #6 Seguridad de la información |
 
+## Diagrama de arquitectura
+
+- [docs/architecture.md](docs/architecture.md) — versión Mermaid (se renderiza nativamente en GitHub), con referencia de qué ADR justifica cada componente.
+- [diagrams/](diagrams/) — script Python (`diagrams` + Graphviz) que genera la versión con íconos oficiales de AWS.
+
 ## Convenciones de este registro
 
 - **Un ADR = una decisión.** Si dos decisiones se pueden justificar de forma independiente, se documentan por separado, aunque estén relacionadas.
